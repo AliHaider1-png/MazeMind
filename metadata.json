@@ -1,0 +1,6 @@
+{
+  "name": "MazeMind: The Adaptive Labyrinth",
+  "description": "A 2D procedural maze game with multi-agent A* and BFS pathfinding, real-time adaptive difficulty, custom maze lab, WebSocket multiplayer, and online leaderboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
